@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilsoft Go™ - Compte connecté</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #f8f9fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      color: #333;
+    }
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      text-align: center;
+      max-width: 90%;
+      width: 350px;
+    }
+    .logo-img {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 20px;
+      object-fit: contain;
+    }
+    h1 {
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: #111;
+    }
+    p {
+      font-size: 16px;
+      color: #666;
+      line-height: 1.5;
+      margin-bottom: 30px;
+    }
+    .btn {
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      border-radius: 50px;
+      cursor: pointer;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn:hover {
+      background-color: #1d4ed8;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/190/190411.png" alt="Succès" class="logo-img" />
+    <h1>Félicitations !</h1>
+    <p>Votre compte de paiement a été configuré avec succès.</p>
+    <p style="font-size: 14px; margin-top: -15px;">
+      Stripe vérifie actuellement vos informations. Pour terminer, veuillez fermer cette fenêtre (X) ou utiliser le bouton retour de votre téléphone.
+    </p>
+    
+    <!-- Bouton indicatif, car window.close() peut être bloqué par le navigateur -->
+    <a href="javascript:window.close()" class="btn">Fermer la page / Revenir en arrière</a>
+  </div>
+</body>
+</html>
